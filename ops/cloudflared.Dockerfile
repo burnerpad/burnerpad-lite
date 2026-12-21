@@ -2,7 +2,7 @@
 # literally, so Dependabot can propose both together, and add the project's release identity and readiness
 # probe. The release derives the version label and peeled upstream commit from this line; CI checks that the
 # digest runs the named release. Updates are reviewed pull requests, never silently deployed.
-FROM cloudflare/cloudflared:2026.11.2@sha256:55c7e3e8d89d5e8d20b75a82f3602cbf98e06db406e73e282073cfdc5a9a3af6
+FROM cloudflare/cloudflared:2026.12.2@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
 
 ARG UPSTREAM_REVISION=unknown
 ARG BURNERPAD_REVISION=unknown
